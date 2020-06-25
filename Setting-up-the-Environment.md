@@ -5,3 +5,6 @@
 ### Install ROS Kinetic
 
 ### Using the Terminal
+
+
+Next Tutorial: installing your [first ROS package](../First-ROS-Package).
