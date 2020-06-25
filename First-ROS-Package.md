@@ -6,4 +6,4 @@
 - Update bashrc, etc
 - Run `catkin_make`
 
-Next Tutorial: [run a simulation](Running-a-Simulation).
+Next Tutorial: [running a simulation](Run-a-Simulation).
