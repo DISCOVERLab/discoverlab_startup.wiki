@@ -7,4 +7,4 @@
 ### Using the Terminal
 
 
-Next Tutorial: installing your [first ROS package](../First-ROS-Package).
+Next Tutorial: installing your [first ROS package](First-ROS-Package).
