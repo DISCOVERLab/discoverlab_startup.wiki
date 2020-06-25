@@ -5,3 +5,5 @@
 - Fork this repository
 - Update bashrc, etc
 - Run `catkin_make`
+
+Next Tutorial: [running a simulation](Running-a-Simulation).
