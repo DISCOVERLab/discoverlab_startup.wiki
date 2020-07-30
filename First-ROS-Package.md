@@ -1,6 +1,10 @@
 In this tutorial, you will learn how to create a new ROS package. Further details can be found at the [ROS Beginner Tutorials](http://wiki.ros.org/ROS/Tutorials). We assume you are running Ubuntu 16.04, have installed ROS Kinetic, and know the basics of working in the terminal. 
 
+### Create a ROS/catkin workspace
+
 First you will need to create a ROS workspace. Usually this is a folder called `catkin_ws`, located in your home directory. Follow the instructions on [this page](http://wiki.ros.org/ROS/Tutorials/InstallingandConfiguringROSEnvironment) to do so. 
+
+### Clone this package using git
 
 The ROS Beginner Tutorials show you how to create your own package from scratch. Feel free to look into that if you're interested, but here we'll show you how to copy and modify an existing package, which I find to be a more common workflow. 
 
@@ -13,6 +17,8 @@ Once you have a fork, clone this fork to `~/catkin_ws/src`. This can be done wit
 - Change directory by running `cd ~/catkin_ws/src`
 - Clone the repository by running `git clone github.com/[your username]/discoverlab_startup`. 
 Now you should see a folder called `discoverlab_startup` inside the `catkin_ws/src` folder. Congratulations, you have successfully cloned the package!
+
+### Final Setup
 
 In order for ROS to recognize that a new package has just been dropped in, you need to run the following lines:
 ```
