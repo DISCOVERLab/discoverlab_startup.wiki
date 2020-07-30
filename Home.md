@@ -6,7 +6,7 @@ This wiki will provides instructions on setting up a ROS environment and using R
 - [Running a simulation](Run-a-Simulation)
 - [Controlling a robot](Controlling-a-Robot)
 
-### Advanced Tutorials:
+### Advanced Tutorials: (coming soon)
 - Reading sensor data
 - Trajectory tracking
 - Path planning
