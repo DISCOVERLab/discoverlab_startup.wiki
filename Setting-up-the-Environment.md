@@ -7,6 +7,7 @@ There are three options:
 1. Use the computers in the lab. This is the least ideal option, since you'll need to come in to the lab to work on things, and won't have total control of the system. 
 2. Use a [virtual machine](https://medium.com/@tushar0618/install-ubuntu-16-04-lts-on-virtual-box-desktop-version-30dc6f1958d0). This will be a lot slower than a natively installed version, but should work.
 3. Install Ubuntu on your personal machine. I recommend dual booting. You should be sure to back up your computer before trying this. There are plenty of tutorials online, here is [one](https://www.linuxtechi.com/how-to-dual-boot-windows-10-ubuntu-16-04/). 
+    - One important note here: the tutorial above has you make a separate `/home` partition, which stores user-specific files. I'd recommend not making such a separate home partition, and just using a single root (`/`) partition for everything. 
 
 ### Install ROS Kinetic
 
